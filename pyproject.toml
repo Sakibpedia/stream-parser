@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stream-parser"
+version = "0.1.0"
+description = "Parse SSE chunks from streaming LLM responses. Zero dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "S M Nazmuz Sakib" }]
+
+[tool.setuptools]
+packages = ["stream_parser"]
